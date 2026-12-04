@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>College Student Portal</title>
+</head>
+<body>
+   
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a> | 
+        <a href="#dashboard">Dashboard</a> | 
+        <a href="#courses">Courses</a> | 
+        <a href="#feedback">Feedback</a>
+    </nav>
+    <hr>
+
+    <!-- Feedback Message -->
+    <div>
+        <p><strong>Success Message:</strong> Your profile has been updated successfully!</p>
+    </div>
+    <hr>
+     
+    <!-- Main Table with 3 Rows for Perfect Alignment -->
+    <table border="0" width="100%" cellpadding="5" cellspacing="0">
+        
+        <!-- Row 1: Student Dashboard & 1st Image (Expanded Horizontally) -->
+        <tr valign="top">
+            <td width="65%">
+                <section id="dashboard">
+                    <h2>Student Dashboard</h2>
+                    <p><strong>Name:</strong> Viren &nbsp;&nbsp;|&nbsp;&nbsp; <strong>Student ID:</strong> 2610990581</p>
+                    <p><strong>Status:</strong> Active &nbsp;&nbsp;|&nbsp;&nbsp; <strong>Department:</strong> Computer Science & Engineering</p>
+                    <p><strong>Semester:</strong> 1st Semester &nbsp;&nbsp;|&nbsp;&nbsp; <strong>Batch:</strong> 2026-2030</p>
+                    <p><strong>Institutional Email:</strong> viren0581@chitkara.edu.in</p>
+                </section>
+            </td>
+            <td width="35%" align="center">
+                <img src="d:\books 3.jpg" alt="Books Image" width="220" height="140">
+            </td>
+        </tr>
+
+        <tr><td colspan="2"><hr></td></tr>
+
+        <!-- Row 2: Enrolled Courses & 2nd Image -->
+        <tr valign="top">
+            <td width="65%">
+                <section id="courses">
+                    <h2>Enrolled Courses</h2>
+                    <ul>
+                        <li>Introduction to C Programming (Fundamentals of Structured Programming & Logic)</li>
+                        <li>Web Development Basics (HTML5, Native Layouts & Responsive Web Design)</li>
+                        <li>Rudiments of Artificial Intelligence (Machine Learning Concepts & Neural Networks)</li>
+                        <li>Data Structures & Algorithms (Arrays, Linked Lists, Trees & Complexity Analysis)</li>
+                    </ul>
+                </section>
+            </td>
+            <td width="35%" align="center">
+                <img src="d:\books 3.jpg" alt="Books Image" width="220" height="140">
+            </td>
+        </tr>
+
+        <tr><td colspan="2"><hr></td></tr>
+
+        <!-- Row 3: Student Feedback Form & 3rd Image (Expanded Horizontally) -->
+        <tr valign="top">
+            <td width="65%">
+                <section id="feedback">
+                    <h2>Student Feedback Form</h2>
+                    <form>
+                        <label for="student-name">Full Name:</label><br>
+                        <input type="text" id="student-name" name="student-name" value="Viren" size="48"><br><br>
+         
+                        <label for="category">Query Category & Priority:</label><br>
+                        <select id="category" name="category">
+                            <option value="academic">Academic Support</option>
+                            <option value="technical">Technical Issue</option>
+                            <option value="administrative">Administrative Request</option>
+                        </select>
+                        <select id="priority" name="priority">
+                            <option value="normal">Normal Priority</option>
+                            <option value="urgent">Urgent Priority</option>
+                        </select><br><br>
+         
+                        <label for="message">Detailed Message / Query Description:</label><br>
+                        <textarea id="message" name="message" rows="3" cols="52" placeholder="Please write your query description here in detail..."></textarea><br><br>
+         
+                        <button type="submit">Submit Form</button>
+                        <button type="reset">Clear Fields</button>
+                    </form>
+                </section>
+            </td>
+            <td width="35%" align="center">
+                <img src="d:\books 3.jpg" alt="Books Image" width="220" height="140">
+            </td>
+        </tr>
+
+    </table>
+
+    <hr>
+    
+    <footer>
+        <p>&copy; 2026 College Student Portal System</p>
+    </footer>
+
+</body>
+</html>
+ 

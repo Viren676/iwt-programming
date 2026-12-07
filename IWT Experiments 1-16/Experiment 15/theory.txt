@@ -1,0 +1,58 @@
+# Experiment 15
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge    
+- Browser Developer Tools (Device Toolbar) to test screen sizes  
+
+## Theory
+
+### 1. RESPONSIVE WEB DESIGN
+
+Responsive web design makes one page adapt to mobile phones, tablets and desktops, so users get a good layout on every screen size.  
+
+### 2. VIEWPORT META TAG
+
+`<meta name="viewport" content="width=device-width, initial-scale=1.0">` tells mobile browsers to use the real device width instead of a zoomed-out desktop width.  
+
+### 3. RELATIVE UNITS
+
+- `%`: relative to the parent.  
+- `em`: relative to the parent's font size; `rem`: relative to the root font size.  
+- `vw` and `vh`: 1% of the viewport width and height; `vmin` and `vmax` use the smaller or larger side.  
+
+### 4. MEDIA QUERIES AND BREAKPOINTS
+
+A media query applies CSS only when a condition is true, for example `@media screen and (max-width: 600px) { ... }`. The widths at which the layout changes are called breakpoints. Typical breakpoints: about 600px for phones, about 992px for tablets, and larger for desktops.  
+
+### 5. FLEXIBLE LAYOUT
+
+Flexbox with `flex-wrap`, percentage widths and `max-width` let columns stack or sit side by side.  
+
+### 6. MOBILE-FIRST DESIGN
+
+The base styles are written for small screens and extra styles are added for larger ones.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+6. Press F12, open the Device Toolbar and test phone, tablet and desktop widths.  
+
+## Result
+
+A responsive news portal page was created using viewport units, relative units, breakpoints and media queries.

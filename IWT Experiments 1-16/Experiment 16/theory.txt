@@ -1,0 +1,56 @@
+# Experiment 16
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+### 1. PSEUDO-CLASSES
+
+A pseudo-class (single colon) selects an element in a particular state or position, with no extra HTML.  
+- `:hover`: when the mouse is over the element.  
+- `:focus` and `:focus-visible`: when the element has keyboard focus.  
+- `:checked`: a selected checkbox or radio button.  
+- `:first-child` and `:nth-child(even)`: by position among siblings.  
+- `:not()`, `:disabled`, `:active`, `:visited` and others.  
+
+### 2. PSEUDO-ELEMENTS
+
+A pseudo-element (double colon) styles a part of an element or creates extra content.  
+- `::before` and `::after` insert generated content before or after an element's content using the `content` property. They are used for decorations, icons, labels and quote marks without changing the HTML.  
+- `::first-letter` styles the first letter (drop cap) and `::first-line` the first line.  
+- `::selection` styles text selected by the user.  
+- `::placeholder` and `::marker` style input hints and list markers.  
+
+### 3. THE CONTENT PROPERTY
+
+`::before` and `::after` work only when `content` is set, for example `content: "✔ ";`. The generated content cannot be selected and is not part of the HTML.  
+
+### 4. ATTRIBUTE-BASED USE
+
+A selector such as `nav a[href^="http"]::after { content: " ↗"; }` adds an arrow after external links automatically.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+6. Move the mouse over the links, press Tab and select text to see the pseudo-class and pseudo-element effects.  
+
+## Result
+
+A webpage was developed using pseudo-classes and pseudo-elements, with ::before and ::after inserting decorative and functional content without changing the HTML.

@@ -1,0 +1,51 @@
+# Experiment 6
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+### 1. HTML FORMS
+
+A form collects data from the user and sends it to a server. `<form>` is the container, and `action` and `method` (GET or POST) say where and how the data is sent.  
+
+### 2. FORM CONTROLS
+
+- Text field `<input type="text">`: single-line text such as name or city.  
+- Email, tel, date: `type="email"`, `type="tel"` and `type="date"` give suitable keyboards or pickers.  
+- Password field `type="password"`: hides the typed characters.  
+- Radio buttons `type="radio"`: choose one option from a group that shares the same `name`.  
+- Checkboxes `type="checkbox"`: choose zero or more options.  
+- Dropdown list `<select>` with `<option>`: choose from a list.  
+- Text area `<textarea>`: multi-line text.  
+- File upload `type="file"`: choose a file.  
+- Buttons: `type="submit"` sends the form and `type="reset"` clears it; `<button>` can be used for both.  
+
+### 3. LABELS AND ATTRIBUTES
+
+- `<label for="id">` connects text with a control, so clicking the text focuses the control.  
+- `name` identifies the value on submission, `id` identifies the element, `placeholder` shows a hint, and `value` sets the default or submitted value.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+
+## Result
+
+An HTML5 student registration form was created with text, password, email, date, radio, checkbox, dropdown, file and button controls.

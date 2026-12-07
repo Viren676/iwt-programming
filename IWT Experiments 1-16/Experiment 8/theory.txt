@@ -1,0 +1,54 @@
+# Experiment 8
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+### 1. META TAGS
+
+`<meta>` tags sit in `<head>` and give information about the page.  
+- `charset="UTF-8"`: the character encoding.  
+- `name="viewport"`: makes the page scale properly on mobile screens.  
+- `name="description"`: short summary that search engines may show under the title.  
+- `name="keywords"`: related words for the page.  
+- `name="author"`: the name of the author.  
+
+### 2. PAGE TITLE AND FAVICON
+
+- `<title>` appears in the browser tab and as the headline in search results, so it should be clear and unique.  
+- A favicon is the small icon in the tab, added with `<link rel="icon" href="favicon.ico">`.  
+
+### 3. SEMANTIC ELEMENTS AND SEO
+
+Search Engine Optimization (SEO) helps a page appear higher in search results. Basic practices:  
+- Use a meaningful title and description.  
+- Use one `<h1>` and then `<h2>`, `<h3>` in order.  
+- Use semantic elements (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`).  
+- Write useful content and add `alt` text to images.  
+- Make the page mobile friendly.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+6. Open the page source (Ctrl + U) to check the meta tags in the head.  
+
+## Result
+
+An online course webpage was prepared using meta tags, a favicon, a page title, semantic elements, headings and basic SEO practices.

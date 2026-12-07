@@ -1,0 +1,48 @@
+# Experiment 3
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+### 1. SEMANTIC HTML5 ELEMENTS
+
+A semantic element describes the meaning of its content, so both the browser and the developer know what the block is for. This helps accessibility, search engines and code readability compared with using only `<div>` tags.  
+
+- `<header>`: introductory content of a page or section, such as the title and logo.  
+- `<nav>`: a block of navigation links.  
+- `<section>`: a thematic group of content, normally with its own heading.  
+- `<article>`: self-contained content that makes sense on its own, such as a news item.  
+- `<aside>`: side content related to the main content, such as a notice board.  
+- `<footer>`: closing content such as contact details and copyright.  
+- `<main>`: the main content of the page.  
+
+### 2. SUPPORTING ELEMENTS USED
+
+- Lists (`<ul>`, `<li>`) for courses and notices.  
+- Tables (`<table>`, `<tr>`, `<td>`) for the layout and for the faculty list.  
+- Anchor links with `#id` to jump to a section of the same page.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+
+## Result
+
+A department webpage was developed using the semantic HTML5 elements header, nav, section, aside and footer.

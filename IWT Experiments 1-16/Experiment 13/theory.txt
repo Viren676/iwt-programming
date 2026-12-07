@@ -1,0 +1,55 @@
+# Experiment 13
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+### 1. THE CSS BOX MODEL
+
+Every HTML element is a rectangular box made of four layers, from inside to outside:  
+- Content: the text or image, sized by `width` and `height`.  
+- Padding: space between the content and the border.  
+- Border: the edge around the padding, set with width, style and colour (`solid`, `dashed`, `dotted`, `double`).  
+- Margin: space outside the border that separates the box from other elements.  
+
+### 2. BACKGROUNDS
+
+`background-color` and other background properties fill the area behind the content and padding.  
+
+### 3. WIDTH AND HEIGHT
+
+`width`, `height`, `min-width` and `max-width` control the size of the content box.  
+
+### 4. BOX-SIZING
+
+- `content-box` (default): width and height apply only to the content; padding and border are added outside, so the total size grows.  
+- `border-box`: width and height include the content, padding and border, so the total size stays equal to the value given. This makes layouts easier to calculate.  
+
+### 5. LAYOUT USED
+
+CSS Grid (`display: grid`) places the cards in two columns, and `@media print` / `@page` rules are used to print the page cleanly.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+
+## Result
+
+A product/service card layout was designed using margins, padding, borders, backgrounds, width, height and the CSS box-sizing property.

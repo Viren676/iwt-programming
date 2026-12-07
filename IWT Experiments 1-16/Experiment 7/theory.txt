@@ -1,0 +1,51 @@
+# Experiment 7
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+### 1. FORM VALIDATION
+
+Validation checks the input before the form is sent. HTML5 can do much of this without JavaScript; if a rule fails, the browser blocks submission and shows a message.  
+
+### 2. VALIDATION ATTRIBUTES
+
+- `required`: the field cannot be left empty.  
+- `minlength` and `maxlength`: minimum and maximum number of characters.  
+- `min` and `max`: lowest and highest allowed value for number and date fields.  
+- `pattern`: a regular expression the value must match, for example `[0-9]{10}` for a 10-digit number. `title` explains the rule to the user.  
+- `type="email"`: the value must look like an e-mail address (contains `@`).  
+- `type="url"`: the value must be a valid URL.  
+- `type="number"`: only numbers are accepted.  
+
+### 3. BENEFITS AND LIMITS
+
+- Gives quick feedback and reduces wrong data.  
+- Works in all modern browsers with no extra code.  
+- It is client-side only, so the server must validate the data again for security.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+6. Test each rule by leaving required fields empty and entering wrong values, then press Submit.  
+
+## Result
+
+HTML5 validation was added to the registration form using required, minlength, maxlength, pattern, min, max, email and url.

@@ -1,0 +1,55 @@
+# Experiment 14
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+### 1. FLEXBOX
+
+Flexbox is a one-dimensional layout model. A parent set to `display: flex` becomes a flex container and its children become flex items that can be aligned and spaced easily.  
+
+### 2. FLEX CONTAINER PROPERTIES
+
+- `flex-direction`: `row` (default), `row-reverse`, `column`, `column-reverse`.  
+- `flex-wrap`: `nowrap`, `wrap`; lets items move to the next line when space runs out.  
+- `justify-content`: aligns items on the main axis (`flex-start`, `center`, `space-between`, `space-around`, `space-evenly`).  
+- `align-items`: aligns items on the cross axis (`stretch`, `center`, `flex-start`, `flex-end`).  
+- `gap`: space between items.  
+
+### 3. FLEX ITEM PROPERTIES
+
+- `flex-grow`: how much an item can grow.  
+- `flex-shrink`: how much it can shrink.  
+- `flex-basis`: starting size.  
+- `flex: 1 1 300px`: shorthand for grow, shrink and basis.  
+- `align-self` and `order` change one item's alignment or position.  
+
+### 4. RESPONSIVE BEHAVIOUR
+
+With `flex-wrap` and a `flex-basis` the cards automatically move to new rows on narrow screens.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+6. Resize the browser window to see the cards wrap.  
+
+## Result
+
+A responsive food menu was developed using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.

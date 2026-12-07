@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive News Portal</title>
+<style>
+    * {
+box-sizing: border-box;
+}
+
+html {
+font-size: 16px;
+-webkit-print-color-adjust: exact;
+print-color-adjust: exact;
+}
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f2f4f7;
+color: #222222;
+line-height: 1.5;
+-webkit-print-color-adjust: exact;
+print-color-adjust: exact;
+}
+header {
+background-color: #1b2631;
+color: white;
+min-height: 14vh;
+padding: 2.5vh 4vw;
+text-align: center;
+}
+header h1 {
+margin: 0;
+font-size: 2.2rem;
+letter-spacing: 0.02em;
+}
+
+header p {
+margin-top: 0.5em;
+font-size: 1rem;
+color: #d5dbdb;
+}
+
+nav {
+background-color: #2e4053;
+padding: 1.5vh 4vw;
+text-align: center;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+font-size: 1rem;
+margin: 0 1em;
+padding: 0.35em 0.7em;
+display: inline-block;
+}
+
+nav a:hover {
+background-color: #1b2631;
+border-radius: 4px;
+}
+
+.breaking-bar {
+width: 92vw;
+margin: 2vh auto 0 auto;
+padding: 1.5vmin 2vw;
+background-color: #c0392b;
+color: white;
+font-size: 0.95rem;
+font-weight: bold;
+border-radius: 3px;
+}
+
+.portal-container {
+width: 92vw;
+margin: 2.5vh auto;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: flex-start;
+}
+
+.main-content {
+width: 66%;
+}
+
+.lead-story {
+background-color: #ffffff;
+border: 1px solid #cccccc;
+border-top: 4px solid #2874a6;
+padding: 1.5rem;
+margin-bottom: 2vh;
+}
+
+.lead-story h2 {
+margin-top: 0;
+font-size: 1.6rem;
+color: #1b2631;
+}
+
+.category-tag {
+display: inline-block;
+background-color: #2874a6;
+color: white;
+font-size: 0.8em;
+padding: 0.25em 0.65em;
+margin-bottom: 0.8em;
+border-radius: 2px;
+}
+
+.sub-news-grid {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+
+.news-card {
+width: 48.5%;
+background-color: #ffffff;
+border: 1px solid #cccccc;
+padding: 1.2rem;
+margin-bottom: 2vh;
+}
+
+.news-card h3 {
+margin-top: 0;
+font-size: 1.15rem;
+color: #1b2631;
+}
+
+.sidebar {
+width: 32%;
+background-color: #ffffff;
+border: 1px solid #cccccc;
+padding: 1.5rem;
+}
+
+.sidebar h3 {
+margin-top: 0;
+font-size: 1.25rem;
+border-bottom: 2px solid #2e4053;
+padding-bottom: 0.4em;
+}
+
+.sidebar ul {
+padding-left: 1.2em;
+margin-bottom: 0;
+}
+
+.sidebar li {
+margin-bottom: 0.8em;
+font-size: 0.95rem;
+}
+
+footer {
+background-color: #1b2631;
+color: white;
+text-align: center;
+padding: 2vh 4vw;
+margin-top: 3vh;
+font-size: 0.9rem;
+}
+
+/* Tablet Breakpoint */
+@media screen and (max-width: 992px) {
+html {
+font-size: 15px;
+}
+
+header h1 {
+font-size: 1.9rem;
+}
+
+.main-content {
+width: 100%;
+}
+
+.sidebar {
+width: 100%;
+margin-top: 1vh;
+}
+}
+
+/* Mobile Breakpoint */
+@media screen and (max-width: 600px) {
+html {
+font-size: 14px;
+}
+
+header h1 {
+font-size: 1.5rem;
+}
+
+nav a {
+display: block;
+margin: 0.4em 0;
+border-bottom: 1px solid #415a77;
+padding: 0.5em;
+}
+
+.portal-container,
+.breaking-bar {
+width: 96vw;
+}
+
+.news-card {
+width: 100%;
+}
+
+.lead-story,
+.sidebar {
+padding: 1rem;
+}
+}
+
+/* Print / Ctrl + P Styling */
+@media print {
+    * {
+-webkit-print-color-adjust: exact !important;
+print-color-adjust: exact !important;
+}
+
+body {
+background-color: #f2f4f7 !important;
+color: #222222 !important;
+}
+
+header,
+footer {
+background-color: #1b2631 !important;
+color: #ffffff !important;
+}
+
+nav {
+background-color: #2e4053 !important;
+}
+
+.breaking-bar {
+background-color: #c0392b !important;
+color: #ffffff !important;
+}
+
+.category-tag {
+background-color: #2874a6 !important;
+color: #ffffff !important;
+}
+
+.lead-story,
+.news-card,
+.sidebar {
+background-color: #ffffff !important;
+break-inside: avoid;
+page-break-inside: avoid;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Campus &amp; Tech Gazette</h1>
+<p>Responsive News Portal for Desktop, Tablet, and Mobile Viewports</p>
+</header>
+
+<nav>
+<a href="#top">Home</a>
+<a href="#tech">Technology</a>
+<a href="#campus">Campus</a>
+<a href="#academics">Academics</a>
+<a href="#sports">Sports</a>
+</nav>
+
+<div class="breaking-bar">
+BREAKING: Annual 24-Hour Coding Hackathon registrations are now open for all B.Tech students.
+</div>
+
+<div class="portal-container">
+
+<main class="main-content">
+<article class="lead-story">
+<span class="category-tag">Technology</span>
+<h2>Web Development Lab Upgraded for Modern Responsive Design</h2>
+<p>
+The Computer Science department has updated all lab systems with modern web browsers, inspection panels, and built-in developer tools so students can test responsive layouts, media queries, fluid grids, and scaling behavior across desktop, tablet, and mobile screens during practical assignments.
+</p>
+<p>
+Students can inspect fluid grids, viewport units, relative typography, and breakpoint behavior in real time during practical lab sessions while resizing screens to check alignment, spacing, and readability across devices..
+</p>
+</article>
+
+<div class="sub-news-grid">
+<article class="news-card">
+<span class="category-tag">Academics</span>
+<h3>Mid-Semester Practical Schedule Announced</h3>
+<p>
+Practical evaluations for Internet and Web Technologies and C Programming begin next week in the main computer labs.
+</p>
+</article>
+
+<article class="news-card">
+<span class="category-tag">Campus</span>
+<h3>Workshop on CSS Media Queries This Friday</h3>
+<p>
+A hands-on session on responsive design, relative units, and media query breakpoints will take place in the main seminar hall.
+</p>
+</article>
+</div>
+</main>
+
+<aside class="sidebar">
+<h3>Latest Updates</h3>
+<ul>
+<li>Central library extends reading room hours ahead of exams.</li>
+<li>Student coding club opens applications for new members.</li>
+<li>Inter-college basketball tournament kicks off next Monday.</li>
+<li>Updated lab manuals and sample sheets are live on the portal.</li>
+<li>Tech fest poster and project submissions close this Sunday.</li>
+</ul>
+</aside>
+</div>
+<footer>
+<p>&copy; 2026 Campus &amp; Tech Gazette | Responsive Web Design Assignment</p>
+</footer>
+
+</body>
+</html>

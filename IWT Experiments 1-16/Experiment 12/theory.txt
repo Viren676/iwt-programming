@@ -1,0 +1,51 @@
+# Experiment 12
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+### 1. CSS SELECTORS
+
+- Element selector: `p { }` selects all paragraphs.  
+- Class selector: `.card { }` selects elements with `class="card"`.  
+- ID selector: `#student-banner { }` selects the one element with that id.  
+- Attribute selector: `[data-status="active"]`, `input[type="email"]` and `[href^="https"]` (starts with).  
+- Combined selectors: `.card p.spec-test` (descendant), `.direct-child-demo > p` (child), `h3 + p` (adjacent sibling) and `.tag-anchor ~ span` (general sibling).  
+- Group selector: `h1, h2 { }`.  
+
+### 2. SPECIFICITY
+
+When two rules target the same element, the one with higher specificity wins. The order from highest to lowest is: inline style, ID selector, class / attribute / pseudo-class selector, element selector. If specificity is equal, the rule written later wins. `!important` overrides normal rules.  
+
+### 3. INHERITANCE
+
+Some properties such as `color`, `font-family` and `line-height` pass from a parent to its children automatically. Others, such as `border`, `margin` and `padding`, do not. The keywords `inherit`, `initial` and `unset` control this behaviour.  
+
+### 4. CASCADE
+
+The cascade decides the final style using origin, specificity and order of the rules.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+
+## Result
+
+A student profile webpage was created demonstrating element, class, ID, attribute and combined selectors, along with specificity and inheritance.

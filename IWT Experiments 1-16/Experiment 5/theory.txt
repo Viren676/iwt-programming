@@ -1,0 +1,54 @@
+# Experiment 5
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge    
+- Media Files: Sample image, audio (.mp3) and video (.mp4) files  
+
+## Theory
+
+### 1. IMAGES
+
+`<img src="" alt="" width="" height="">` embeds an image. `src` is the file path, `alt` is alternate text, and `width`/`height` fix the size. Common formats are JPEG, PNG, GIF, WebP and SVG.  
+
+### 2. AUDIO
+
+`<audio>` plays sound without any plug-in.  
+- `controls` shows play, pause and volume buttons.  
+- `autoplay`, `loop` and `muted` control playback.  
+- `<source src="" type="audio/mpeg">` gives the file; several `<source>` tags can be given so the browser picks a format it supports.  
+
+### 3. VIDEO
+
+`<video>` plays video in the same way, with the attributes `controls`, `width`, `height`, `poster`, `autoplay`, `loop` and `muted`. `<source type="video/mp4">` names the file. Text written inside the tag is shown if the browser does not support the element.  
+
+### 4. MIME TYPES
+
+`image/jpeg`, `audio/mpeg` and `video/mp4` tell the browser the type of the media file.  
+
+### 5. TABLES
+
+An event schedule is shown in a `<table>` with rows for timings.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+
+## Result
+
+A college event webpage was created with images, audio and video using the img, audio, video and source elements.

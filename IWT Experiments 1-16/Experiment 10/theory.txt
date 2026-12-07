@@ -1,0 +1,50 @@
+# Experiment 10
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge    
+- Optional: Browser Lighthouse / screen reader for checking  
+
+## Theory
+
+### 1. WEB ACCESSIBILITY
+
+Web accessibility means building pages that can be used by everyone, including people with visual, hearing, motor or cognitive disabilities and people who use screen readers or only a keyboard.  
+
+### 2. ACCESSIBILITY TECHNIQUES
+
+- Semantic HTML: `header`, `nav`, `main`, `section`, `article` and `footer` let assistive technology understand the page structure.  
+- Alternative text: every meaningful image needs a descriptive `alt`; `<figure>` and `<figcaption>` can add a caption.  
+- Labels: each form control has a `<label for="id">` linked to it.  
+- Keyboard navigation: links and controls can be reached with the Tab key, and `accesskey` can add shortcuts.  
+- ARIA attributes: `aria-label` gives a name to regions such as `<nav aria-label="Main Navigation">`.  
+- Heading order and clear link text help users who move by headings or links.  
+- The `lang` attribute on `<html>` helps screen readers pronounce text correctly.  
+
+### 3. WCAG PRINCIPLES
+
+The Web Content Accessibility Guidelines are based on four principles: content must be Perceivable, Operable, Understandable and Robust (POUR).  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+6. Press the Tab key to move through links and form fields, and use the accesskey shortcuts to test keyboard use.  
+
+## Result
+
+The student webpage was made accessible using semantic elements, labels, alternative text, ARIA attributes, access keys and keyboard-friendly navigation.

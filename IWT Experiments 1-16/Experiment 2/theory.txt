@@ -1,0 +1,58 @@
+# Experiment 2
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+### 1. HTML5 DOCUMENT STRUCTURE
+
+HTML (HyperText Markup Language) describes the structure of a web page with elements written as tags. A basic HTML5 page has this skeleton:  
+- `<!DOCTYPE html>`: tells the browser that the page is HTML5.  
+- `<html lang="en">`: the root element; `lang` declares the page language.  
+- `<head>`: holds information about the page that is not displayed, such as `<meta charset="UTF-8">` and `<title>`.  
+- `<body>`: holds everything the user sees.  
+
+### 2. HEADINGS AND PARAGRAPHS
+
+- `<h1>` to `<h6>` define headings, from most important to least important. Use one `<h1>` per page.  
+- `<p>` defines a paragraph; `<br>` gives a line break and `<hr>` draws a horizontal rule.  
+
+### 3. TEXT FORMATTING
+
+- `<strong>` (important, bold) and `<em>` (emphasis, italic) carry meaning.  
+- `<b>`, `<i>`, `<u>`, `<mark>`, `<sub>` and `<sup>` change only the appearance.  
+- Inline styles such as `style="float: right;"` can position an element on the page.  
+
+### 4. COMMENTS
+
+`<!-- comment -->` is ignored by the browser. Comments explain the code to the programmer.  
+
+### 5. HYPERLINKS AND IMAGES
+
+- `<a href="URL">text</a>` creates a link. `target="_blank"` opens the link in a new tab.  
+- `<img src="path" alt="text" width="" height="">` inserts an image; `alt` is shown if the image cannot load and is read by screen readers.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+
+## Result
+
+A personal profile webpage was created using the HTML5 document structure, headings, paragraphs, text formatting, comments, images and hyperlinks.

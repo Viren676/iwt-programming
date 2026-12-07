@@ -1,0 +1,234 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Food Menu</title>
+<style>
+    * {
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f5f5f5;
+margin: 12px;
+-webkit-print-color-adjust: exact;
+print-color-adjust: exact;
+}
+
+header {
+text-align: center;
+background-color: #2c3e50;
+color: white;
+padding: 12px;
+margin-bottom: 12px;
+}
+
+header h1 {
+margin: 0 0 4px 0;
+font-size: 24px;
+}
+
+header p {
+margin: 0;
+font-size: 14px;
+}
+
+/* Flex navigation bar */
+nav {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 10px;
+margin-bottom: 14px;
+}
+
+nav button {
+padding: 7px 14px;
+background-color: #3498db;
+color: white;
+border: none;
+cursor: pointer;
+font-size: 13px;
+}
+
+/* Flex container for food cards */
+.menu-list {
+display: flex;
+flex-wrap: wrap;
+gap: 14px;
+justify-content: center;
+}
+
+/* Each food card stretches to fill the row */
+.food-card {
+background-color: white;
+border: 1px solid #cccccc;
+flex: 1 1 300px;
+padding: 10px;
+display: flex;
+flex-direction: column;
+gap: 6px;
+break-inside: avoid;
+}
+
+.food-card img {
+width: 100%;
+height: 115px;
+object-fit: cover;
+}
+
+.title-row {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.title-row h2 {
+margin: 0;
+font-size: 16px;
+}
+
+.food-card p {
+margin: 0;
+font-size: 13px;
+}
+
+.price {
+font-weight: bold;
+color: green;
+font-size: 15px;
+}
+
+.bottom-row {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-top: auto;
+padding-top: 4px;
+}
+
+.tag {
+background-color: #e8f5e9;
+color: #2e7d32;
+padding: 3px 7px;
+font-size: 12px;
+}
+
+.add-btn {
+background-color: #2c3e50;
+color: white;
+border: none;
+padding: 5px 10px;
+cursor: pointer;
+font-size: 12px;
+}
+
+footer {
+text-align: center;
+margin-top: 12px;
+color: #555555;
+font-size: 13px;
+}
+@media print {
+body {
+margin: 0;
+background-color: #ffffff;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>My Food Menu</h1>
+<p>Fresh dishes made daily</p>
+</header>
+<nav>
+<button>All</button>
+<button>Snacks</button>
+<button>Meals</button>
+<button>Drinks</button>
+</nav>
+<main class="menu-list">
+<article class="food-card">
+<img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=500&q=80" alt="Pizza">
+<div class="title-row">
+<h2>Cheese Pizza</h2>
+<span class="price">$10</span>
+</div>
+<p>Soft crust topped with tomato sauce and melted cheese.</p>
+<div class="bottom-row">
+<span class="tag">Veg</span>
+<button class="add-btn">Order</button>
+</div>
+</article>
+<article class="food-card">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Burger">
+<div class="title-row">
+<h2>Classic Burger</h2>
+<span class="price">$8</span>
+</div>
+<p>Grilled patty with lettuce, tomato, cheese, and soft bun.</p>
+<div class="bottom-row">
+<span class="tag">Popular</span>
+<button class="add-btn">Order</button>
+</div>
+</article>
+<article class="food-card">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" alt="Salad Bowl">
+<div class="title-row">
+<h2>Healthy Bowl</h2>
+<span class="price">$9</span>
+</div>
+<p>Fresh veggies, grains, and light dressing in a bowl.</p>
+<div class="bottom-row">
+<span class="tag">Healthy</span>
+<button class="add-btn">Order</button>
+</div>
+</article>
+<article class="food-card">
+<img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=500&q=80" alt="Cold Drink">
+<div class="title-row">
+<h2>Berry Drink</h2>
+<span class="price">$4</span>
+</div>
+<p>Chilled berry drink with mint and ice.</p>
+<div class="bottom-row">
+<span class="tag">Cold</span>
+<button class="add-btn">Order</button>
+</div>
+</article>
+<article class="food-card">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80" alt="Veggie Pizza">
+<div class="title-row">
+<h2>Garden Pizza</h2>
+<span class="price">$11</span>
+</div>
+<p>Loaded with bell peppers, olives, sweet corn, and herbs.</p>
+<div class="bottom-row">
+<span class="tag">Veg</span>
+<button class="add-btn">Order</button>
+</div>
+</article>
+<article class="food-card">
+<img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=500&q=80" alt="Dessert Cake">
+<div class="title-row">
+<h2>Chocolate Cake</h2>
+<span class="price">$6</span>
+</div>
+<p>Rich and soft chocolate slice served with sweet glaze.</p>
+<div class="bottom-row">
+<span class="tag">Dessert</span>
+<button class="add-btn">Order</button>
+</div>
+</article>
+
+</main>
+
+<footer>
+<p>Simple Flexbox Food Menu Example</p>
+</footer>
+
+</body>
+</html>

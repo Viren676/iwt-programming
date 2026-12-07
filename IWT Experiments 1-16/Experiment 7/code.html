@@ -1,0 +1,117 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Validated Student Registration Portal</title>
+</head>
+<body>
+
+    <h1>Comprehensive Student Registration Portal</h1>
+    <p>Please fill out all sections. HTML5 built-in validation attributes will check your inputs automatically before submission.</p>
+    <hr>
+
+    <form>
+        <!-- Outer Table to create a 2-Column Side-by-Side Layout without CSS -->
+        <table border="0" width="100%" cellpadding="10" cellspacing="0">
+            <tr valign="top">
+                <!-- LEFT COLUMN -->
+                <td width="50%">
+                    <h2>1. Personal Details</h2>
+
+                    <label for="fullname">Full Name (Required, 3 to 40 characters):</label><br>
+                    <input type="text" id="fullname" name="fullname" required minlength="3" maxlength="40" placeholder="Enter your full name"><br><br>
+
+                    <label for="email">Institutional Email Address (Must contain '@'):</label><br>
+                    <input type="email" id="email" name="email" required placeholder="student@chitkara.edu.in"><br><br>
+
+                    <label for="password">Create Password (Minimum 6 characters):</label><br>
+                    <input type="password" id="password" name="password" required minlength="6" placeholder="Enter secure password"><br><br>
+
+                    <label for="phone">Phone Number (Exact 10 digits):</label><br>
+                    <input type="text" id="phone" name="phone" pattern="[0-9]{10}" title="Enter exactly 10 numeric digits" required placeholder="9876543210"><br><br>
+
+                    <label for="dob">Date of Birth (Allowed between 2000 and 2008):</label><br>
+                    <input type="date" id="dob" name="dob" min="2000-01-01" max="2008-12-31" required><br><br>
+
+                    <h2>2. Academic Details</h2>
+
+                    <label for="rollno">University Roll Number (Format: 26CSExxxx):</label><br>
+                    <input type="text" id="rollno" name="rollno" pattern="26CSE[0-9]{4}" title="Must start with 26CSE followed by 4 digits" required placeholder="26CSE0106"><br><br>
+
+                    <label for="age">Age (Allowed range: 17 to 25):</label><br>
+                    <input type="number" id="age" name="age" min="17" max="25" required placeholder="18"><br><br>
+
+                    <label for="semester">Current Semester:</label><br>
+                    <select id="semester" name="semester" required>
+                        <option value="">-- Select Semester --</option>
+                        <option value="1">Semester 1</option>
+                        <option value="2">Semester 2</option>
+                        <option value="3">Semester 3</option>
+                        <option value="4">Semester 4</option>
+                        <option value="5">Semester 5</option>
+                        <option value="6">Semester 6</option>
+                        <option value="7">Semester 7</option>
+                        <option value="8">Semester 8</option>
+                    </select><br><br>
+
+                    <label for="specialization">Preferred Specialization / Track:</label><br>
+                    <select id="specialization" name="specialization" required>
+                        <option value="">-- Choose Track --</option>
+                        <option value="ai_ml">Artificial Intelligence & Machine Learning</option>
+                        <option value="cyber">Cyber Security</option>
+                        <option value="cloud">Cloud Computing & DevOps</option>
+                        <option value="fullstack">Full Stack Software Engineering</option>
+                        <option value="data_science">Data Science & Analytics</option>
+                    </select><br><br>
+
+                    <label for="portfolio">Personal Portfolio or LinkedIn URL:</label><br>
+                    <input type="url" id="portfolio" name="portfolio" placeholder="https://example.com" required><br><br>
+                </td>
+
+                <!-- RIGHT COLUMN -->
+                <td width="50%">
+                    <div align="center">
+                        <img src="d:\chitkara logo 2.jpg" alt="Chitkara University Logo" width="280">
+                    </div>
+                    <br>
+
+                    <h2>3. Emergency Contact Details</h2>
+                    <label for="guardian_name">Guardian/Parent Name:</label><br>
+                    <input type="text" id="guardian_name" name="guardian_name" required placeholder="Enter guardian name"><br><br>
+
+                    <label for="guardian_phone">Emergency Contact Number:</label><br>
+                    <input type="text" id="guardian_phone" name="guardian_phone" pattern="[0-9]{10}" required placeholder="9876543210"><br><br>
+
+                    <h2>4. Additional Information</h2>
+
+                    <label for="dept">Select Department:</label><br>
+                    <select id="dept" name="department" required>
+                        <option value="">-- Choose Department --</option>
+                        <option value="cse">Computer Science & Engineering (CSE)</option>
+                        <option value="ece">Electronics & Communication (ECE)</option>
+                        <option value="mech">Mechanical Engineering</option>
+                    </select><br><br>
+
+                    <label for="hostel">Hostel Accommodation Needed?</label><br>
+                    <select id="hostel" name="hostel" required>
+                        <option value="">-- Select --</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select><br><br>
+
+                    <label for="address">Permanent Address:</label><br>
+                    <textarea id="address" name="address" rows="3" cols="30" placeholder="Enter full address" required></textarea><br><br>
+
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to all university rules and declaration terms.</label><br><br>
+                </td>
+            </tr>
+        </table>
+
+        <hr>
+        <input type="submit" value="Submit Registration">
+        <input type="reset" value="Reset All Fields">
+    </form>
+
+</body>
+</html>

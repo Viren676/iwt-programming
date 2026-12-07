@@ -1,0 +1,120 @@
+# Experiment 1
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11, Linux, or macOS  
+- Web Browser: Google Chrome, Mozilla Firefox, or Microsoft Edge  
+- Network: Active Internet Connection  
+- Tool: Built-in Browser Developer Tools (Network panel)  
+
+## Theory
+
+### 1. CLIENT-SERVER ARCHITECTURE
+
+Client-Server architecture divides the work of a networked application between two kinds of computers: the **client**, which asks for a service, and the **server**, which provides it. Every website we visit works on this model.  
+
+A. The Client:  
+- The client is the program on the user's device that starts the communication. A web browser such as Chrome, Firefox, Edge or Safari is the most common client.  
+- Functions of the client:  
+  * Converts a typed URL, a click or a form submission into an HTTP request.  
+  * Opens a connection to the server using TCP/IP.  
+  * Receives the response and reads the HTML, CSS, JavaScript and media files in it.  
+  * Draws the final page on the screen for the user.  
+
+B. The Server:  
+- The server is a powerful computer, usually in a data centre, that stores website files and databases and is always switched on. Apache, Nginx and Microsoft IIS are common web server programs.  
+- Functions of the server:  
+  * Listens for requests on a port (80 for HTTP, 443 for HTTPS).  
+  * Reads the request, runs any application logic and fetches data from a database if needed.  
+  * Builds a response with a status code and the requested content and sends it back.  
+
+C. Protocol:  
+- Client and server follow HTTP (HyperText Transfer Protocol) on top of TCP/IP. HTTPS is HTTP with TLS encryption, so the data cannot be read or changed on the way.  
+- HTTP is stateless: each request is handled on its own. Cookies, sessions and tokens are used to remember a user between requests.  
+
+### 2. REQUEST-RESPONSE CYCLE
+
+1. The user types a URL or clicks a link.  
+2. The browser creates an HTTP request and sends it to the server.  
+3. The server processes the request and collects the needed files.  
+4. The server sends an HTTP response with a status code and the content.  
+5. The browser renders the response as a web page.  
+
+### 3. STRUCTURE OF AN HTTP REQUEST
+
+- Request line: method, path and version, for example `GET /index.html HTTP/1.1`.  
+- Headers: extra information such as Host, User-Agent, Accept and Cookie.  
+- Body: optional data, mainly used with POST or PUT (for example form data).  
+
+Common HTTP methods:  
+- GET: asks for a resource; it should not change anything on the server.  
+- POST: sends data to the server to create something or perform an action.  
+- PUT: replaces an existing resource completely.  
+- PATCH: changes only part of a resource.  
+- DELETE: removes a resource.  
+- HEAD: same as GET but returns only the headers.  
+- OPTIONS: asks which methods the server supports.  
+
+### 4. STRUCTURE OF AN HTTP RESPONSE
+
+- Status line: version, status code and reason phrase, for example `HTTP/1.1 200 OK`.  
+- Headers: Content-Type, Content-Length, Content-Encoding, Set-Cookie, Cache-Control, Server and Date.  
+- Body: the actual content (HTML, CSS, JavaScript, JSON, images, etc.).  
+
+Status code groups:  
+- 1xx Informational: request received, processing continues (101 Switching Protocols).  
+- 2xx Success: 200 OK, 201 Created, 204 No Content.  
+- 3xx Redirection: 301 Moved Permanently, 302 Found, 304 Not Modified.  
+- 4xx Client error: 400 Bad Request, 401 Unauthorized, 403 Forbidden, 404 Not Found.  
+- 5xx Server error: 500 Internal Server Error, 502 Bad Gateway, 503 Service Unavailable.  
+
+### 5. BROWSER DEVELOPER TOOLS (NETWORK PANEL)
+
+Developer Tools are built into every modern browser. The Network panel records each request the page makes and shows its URL, method, status, size and time. The timing breakdown of a request includes queueing, DNS lookup, initial connection, SSL/TLS handshake, request sent, waiting for the first byte (TTFB) and content download.  
+
+### 6. ADVANTAGES OF CLIENT-SERVER MODEL
+
+- Data is stored and secured in one central place.  
+- Interface work stays on the client and heavy processing stays on the server.  
+- More servers can be added to handle more users.  
+- Any device that speaks HTTP can talk to any web server.  
+
+## Procedure
+
+1. Open Google Chrome, Mozilla Firefox or Microsoft Edge.  
+2. Press F12 (or Ctrl + Shift + I) to open Developer Tools.  
+3. Click the **Network** tab.  
+4. Make sure the record button (red circle) is on and tick **Preserve log**.  
+5. Type `https://example.com` in the address bar and press Enter.  
+6. Watch the list of requests fill up in the Network table.  
+7. Click a request and study its tabs:  
+   - Headers: Request URL, Request Method, Status Code, Remote Address.  
+   - Preview / Response: the content returned by the server.  
+   - Timing: the time spent in each phase of the request.  
+
+## Observation Table
+
+| Parameter | Observed Value / Evidence |
+|---|---|
+| Request URL | https://example.com/ |
+| Request Method | GET |
+| Status Code | 200 OK |
+| Remote Address | Shown in the Headers tab (General section) |
+| Request Headers | Host, Accept, Accept-Encoding, Accept-Language, User-Agent |
+| Response Content-Type | text/html |
+| Other requests seen | Additional requests for .css / .js / image files, where the page uses them |
+
+The browser sent a GET request, the server replied with status 200 OK, and secondary requests for style and script files showed that one page load is made of several separate client-server exchanges.  
+
+## Result
+
+Client-Server architecture was studied, and HTTP requests and responses, including headers and status codes, were observed using the Network panel of the browser Developer Tools.

@@ -1,0 +1,50 @@
+# Experiment 9
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+### 1. UI AND UX
+
+UI (User Interface) is how the page looks: layout, colours, buttons and text. UX (User Experience) is how easy and pleasant the page is to use.  
+
+### 2. BASIC UI/UX PRINCIPLES
+
+- Clear navigation: a menu at a fixed place with short, understandable labels.  
+- Consistency: same fonts, colours, spacing and button style throughout.  
+- Visual hierarchy: headings, sections and spacing show what is most important.  
+- Simplicity: no unnecessary elements.  
+- Feedback: the user gets a message after an action such as submitting a form.  
+- Readability: readable font size and good contrast.  
+- Usability of forms: clear labels, proper input types and visible buttons.  
+
+### 3. ELEMENTS USED
+
+- `<nav>` for the menu and `<section>` for each part of the content.  
+- `<form>`, `<label>`, `<select>`, `<textarea>` and `<button>` for the feedback form.  
+- `<button type="submit">` and `<button type="reset">` for the actions.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+
+## Result
+
+A student portal webpage was created with a clear navigation menu, structured sections, buttons, a form and feedback, following basic UI/UX principles.

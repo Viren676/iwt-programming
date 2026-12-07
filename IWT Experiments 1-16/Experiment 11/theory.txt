@@ -1,0 +1,57 @@
+# Experiment 11
+
+**Name:** Viren  
+**Roll No:** 2610990581  
+**Group:** G 12, Sem: 1st, BE (CSE)  
+**Subject:** Introduction to Web Technologies (26CSE0106)
+
+## Aim
+
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+## Apparatus / Tools Required
+
+- Operating System: Windows 10/11 / Linux / macOS  
+- Text Editor: Notepad / Visual Studio Code  
+- Web Browser: Google Chrome / Mozilla Firefox / Microsoft Edge  
+
+## Theory
+
+### 1. CSS
+
+CSS (Cascading Style Sheets) controls how HTML elements look: colours, fonts, spacing and layout. A rule has a selector and declarations: `selector { property: value; }`.  
+
+### 2. THREE WAYS TO ADD CSS
+
+- Inline CSS: written in the `style` attribute of one element, for example `<p style="color: red;">`. It affects only that element and has the highest priority.  
+- Internal CSS: written inside a `<style>` tag in the `<head>`. It applies to that page only.  
+- External CSS: written in a separate `.css` file and linked with `<link rel="stylesheet" href="style.css">`. One file can style many pages, so it is the preferred method.  
+
+### 3. SELECTORS
+
+- Element selector (`p`), class selector (`.box`), ID selector (`#main-note`) and group selector (`h1, h2`).  
+
+### 4. COLORS
+
+Named colours (crimson), hexadecimal (`#d9534f`), `rgb(25, 135, 84)` and `hsl(265, 70%, 45%)`.  
+
+### 5. UNITS
+
+- Absolute: `px`.  
+- Relative: `em` (relative to the parent font size), `rem` (relative to the root font size), `%`, and viewport units `vw`/`vh`.  
+
+### 6. TYPOGRAPHY AND TEXT STYLING
+
+`font-family`, `font-size`, `font-style`, `font-weight`, `letter-spacing`, `word-spacing`, `line-height`, `text-align`, `text-transform` and `text-decoration`.  
+
+## Procedure
+
+1. Open Notepad or Visual Studio Code and create a new file.  
+2. Type the HTML code given in `code.html` and save the file as `index.html`.  
+3. Keep any image, audio or video files used in the page at the paths given in the code.  
+4. Open `index.html` in a web browser (double-click it or use Open With).  
+5. Check the rendered page in the browser and correct any errors in the code.  
+
+## Result
+
+A webpage was styled using inline, internal and external CSS concepts, demonstrating selectors, colours, units, typography and text styling.
